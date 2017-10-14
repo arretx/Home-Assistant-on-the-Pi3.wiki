@@ -1,6 +1,7 @@
-# Intro
+## Intro
 
-This document outlines my trials and tribulations attempting to setup and configure Home Assistant on the Raspberry Pi 3
+This document outlines my first experience with a Raspberry Pi 3 from unboxing to installation to configuration and implementation of Home Assistant.  I began this project with zero experience with the Pi, and a very limited understanding of Home Assistant.
+
 
 ### Environment
 
