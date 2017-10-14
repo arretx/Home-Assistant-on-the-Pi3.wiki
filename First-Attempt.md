@@ -1,4 +1,4 @@
-
+This first attempt utilized the NOOBS installation that came with the Raspberry Pi3, already loaded on the MicroSD card.
 
 #### 10/05/2017
 
