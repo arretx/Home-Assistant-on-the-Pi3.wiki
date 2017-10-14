@@ -13,5 +13,6 @@ This document outlines my first experience with a Raspberry Pi 3 from unboxing t
 - Logitech USB Keyboard
 - Apple Airport
 
-[[Initial Attempts|Initial Attempts]]  
+[[1st Attempt|1st Attempt]]
+[[2nd Attempt|2nd Attempt]]
 [[3rd Attempt - HASS.IO|3rd Attempt]]
