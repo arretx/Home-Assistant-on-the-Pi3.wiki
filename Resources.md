@@ -36,7 +36,7 @@ It's important to remember that there is a public and a private key that need to
 
 ## 2.  Setup Mosquitto as MQTT Broker
 
-This one has me confused.
+The settings below need to be created.  Put a user name and password in and then attach this to the options in the Mosquitto add-on in HA.
 
 `{
   "plain": true,
@@ -51,24 +51,9 @@ This one has me confused.
   }
 }`
 
-This is what is in the Options window by default:
+- configuration.yaml needs to contain the following:
 
-{
-  "plain": true,
-  "ssl": false,
-  "anonymous": false,
-  "logins": [
-    {
-      "username": "***",
-      "password": "***"
-    }
-  ],
-  "customize": {
-    "active": false,
-    "folder": "mosquitto"
-  },
-  "certfile": "fullchain.pem",
-  "keyfile": "privkey.pem"
-}
+```mqtt:
+  broker: core-mosquitto```
 
-
+  
