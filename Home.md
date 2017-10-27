@@ -16,3 +16,5 @@ This document outlines my first experience with a Raspberry Pi 3 from unboxing t
 [[1st Attempt|First Attempt]]  
 [[2nd Attempt|Second Attempt]]  
 [[3rd Attempt - HASS.IO|3rd Attempt]]
+
+[[Resources|Resources]]
