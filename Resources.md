@@ -51,9 +51,8 @@ The settings below need to be created.  Put a user name and password in and then
   }
 }`
 
-- configuration.yaml needs to contain the following:
-
-```mqtt:
-  broker: core-mosquitto```
+### configuration.yaml needs to contain the following: 
+    mqtt:  
+    ...broker: core-mosquitto
 
   
