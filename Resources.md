@@ -64,7 +64,7 @@ The settings below need to be created.  Put a user name and password in and then
 4. Replace Domains "null" with the address of your domain. "my-domain.duckdns.org"
 5. Save your settings and then click Start to start the DuckDNS service.
 
-In the Configuration.yaml:
+In the Configuration.yaml file:
 
 `http:
   base_url: https://my-domain.duckdns.org:8123
