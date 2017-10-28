@@ -51,8 +51,22 @@ The settings below need to be created.  Put a user name and password in and then
   }
 }`
 
-### configuration.yaml needs to contain the following: 
+### configuration.yaml needs to contain the following:
     mqtt:  
     ...broker: core-mosquitto
 
-  
+
+## 3.  Setup DuckDNS on HASS.io
+
+1. Navigate to Hass.io and click Hass.io on the left menu.
+2. Change "Lets Encrypt" "accept_terms" to "true"
+3. Next to "token" : "add your DuckDNS token that you got from duckdns.org" in quotes.
+4. Replace Domains "null" with the address of your domain. "my-domain.duckdns.org"
+5. Save your settings and then click Start to start the DuckDNS service.
+
+In the Configuration.yaml:
+
+`http:
+  base_url: https://my-domain.duckdns.org:8123
+  ssl_certificate: /ssl/fullchain.pem
+  ssl_key: /ssl/privkey.pem`
