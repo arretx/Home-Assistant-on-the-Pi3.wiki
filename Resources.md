@@ -66,7 +66,7 @@ The settings below need to be created.  Put a user name and password in and then
 
 In the Configuration.yaml file:
 
-`http:
-  base_url: https://my-domain.duckdns.org:8123
-  ssl_certificate: /ssl/fullchain.pem
-  ssl_key: /ssl/privkey.pem`
+`http:  
+  base_url: https://my-domain.duckdns.org:8123  
+  ssl_certificate: /ssl/fullchain.pem  
+  ssl_key: /ssl/privkey.pem`  
