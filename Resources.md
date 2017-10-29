@@ -7,6 +7,9 @@ Notes for configuring and enabling audio on the host device.
 
 [Bestlibre Repo](https://github.com/bestlibre/hassio-addons):  Hass.io Add-ons. [README.md](https://github.com/bestlibre/hassio-addons/blob/master/mopidy/README.md)
 
+### Copy the REPO link into the Add-On Repositories
+Once you do this, you'll be able to install one of the add-ons that have been created here by [bestlibre](https://github.com/bestlibre/)
+
 ## 1. SSH Setup Instructions
 
 - Open Home Assistant (http://hassio.local.8123)
